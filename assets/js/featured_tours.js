@@ -31,12 +31,7 @@ async function loadFeaturedTours() {
             card.classList.add('tour-card');
             card.href = localize(tour.page);
             card.innerHTML = `
-                <img
-                    class="tour-card-image"
-                    src="${tour.cover_image}"
-                    alt="${localize(tour.title)}"
-                    onerror="this.src='/assets/images/gallery/ameringkogel-unter-alm.jpg'"
-                />
+                ${tour.cover_image ? `<img class="tour-card-image" src="${tour.cover_image}" alt="${localize(tour.title)}">` : ""}
                 <div class="tour-card-body">
                     <div class="tour-card-title">${localize(tour.title)}</div>
                     <div class="tour-card-location">📍 ${localize(tour.location)}</div>

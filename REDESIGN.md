@@ -1,18 +1,13 @@
-# Editorial redesign — review draft
+# Editorial photography website
 
-A proposed bilingual first edition for **Jean-Baptiste Edde / jbedde**, designed as a combination of an art exhibition and an independent photographic publication.
+The active bilingual portfolio for **Jean-Baptiste Edde / jbedde** is published at https://jbedde.com/ from the main branch.
 
-- Open `index.html` directly in a modern browser, or serve this branch with any static HTTP server. No build step, framework, dependencies, or remote font loads.
-- Main navigation: Home, Stories, Photographs, About, Contact. Original gallery, tours, articles and assets are retained at their previous repository paths.
-- English and German are present on every new page. The language switch remembers the preference and passes it through internal navigation. Each page has an English source title and a translated runtime title, description, labels, and alt text.
-- The selected photographs are web-optimised copies of photographs already in the public gallery. The source photos are unchanged. The titles, short texts, selections, and sequence of the three essays are proposals for Jean-Baptiste to edit and approve.
-- Contact is currently through @jbedde on Instagram. An email link should be added once the correct email address is confirmed.
-- The previous main branch and custom domain are unchanged; this branch is intended for review, not deployment.
+- Main navigation: Home, Stories, Photographs, About, Contact. The former gallery URL redirects to Photographs.
+- English and German are present on every current editorial page. The language switch remembers the preference and passes it through internal navigation.
+- Only photographs used by the current editorial portfolio are stored in the working tree, under `assets/editorial/images/`. Publish web-optimised, watermarked exports, keep filenames descriptive, and remove photographs no longer referenced by any current page.
+- Older written articles and tour information are retained; retired photographs are no longer part of the working tree. Previous versions remain recoverable in Git history.
+- Contact is currently through @jbedde on Instagram.
 
 ## Add a new story
 
 Copy one of the existing essay HTML pages, change the English text and the corresponding `data-de` German text, and update the `data-title-de` and `data-description-de` values on the HTML element. Add photographs to the story, including meaningful English/German alt text and captions. Add a corresponding story card on `stories.html`. Select featured stories intentionally rather than randomly.
-
-## Before launch
-
-Confirm public name, the final copy and translation, photographic credits and rights, email address, and additional legal/footer information appropriate to the business. Add the latest portfolio images and Quellfassung once Jean-Baptiste approves the public selection. Keep the existing website live until the review draft has been approved.

@@ -1,98 +1,17 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.3.0/css/glightbox.min.css" />
-    <meta name="i18n-namespaces" content="ui,gallery" />
-    <meta name="locales-path" content="../assets/locales" />
-    <meta name="components-path" content="../assets/components" />
-
-
-    <title>Gallery</title>
-    <link rel="stylesheet" href="../assets/css/style.css" />
-    <link rel="stylesheet" href="css/gallery.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photographs — Jean-Baptiste Edde</title>
+  <link rel="canonical" href="https://jbedde.com/photographs.html">
+  <meta http-equiv="refresh" content="0;url=../photographs.html">
+  <script>
+    const lang = new URLSearchParams(location.search).get('lang');
+    location.replace('../photographs.html' + (lang === 'de' || lang === 'en' ? '?lang=' + lang : ''));
+  </script>
 </head>
-
 <body>
-
-    <!-- ── Navigation (injected by navbar.js) ── -->
-    <div id="navbar-placeholder"></div>
-
-    <!-- Header -->
-    <header class="gallery-header">
-        <h1 data-i18n="gallery:header.title">Gallery</h1>
-        <p data-i18n="gallery:header.subtitle">Photos optimized for fast loading</p>
-    </header>
-
-    <!-- ── Filter bar
-         data-type groups filters so only one per group is active at a time
-         data-filter must match the field values used in gallery.json ── -->
-<section id="filters">
-
-    <div class="filter-group">
-        <span class="filter-label" data-i18n="gallery:filters.activity">Activity</span>
-        <button class="filter-btn active" data-type="activity" data-filter="all"
-            data-i18n="gallery:filters.all">All</button>
-        <button class="filter-btn" data-type="activity" data-filter="hiking"
-            data-i18n="gallery:filters.hiking">Hiking</button>
-        <button class="filter-btn" data-type="activity" data-filter="climbing"
-            data-i18n="gallery:filters.climbing">Climbing</button>
-        <button class="filter-btn" data-type="activity" data-filter="mountaineering"
-            data-i18n="gallery:filters.mountaineering">Mountaineering</button>
-        <button class="filter-btn" data-type="activity" data-filter="skitouring"
-            data-i18n="gallery:filters.skitouring">Ski touring</button>
-        <button class="filter-btn" data-type="activity" data-filter="cycling"
-            data-i18n="gallery:filters.cycling">Cycling</button>
-
-    </div>
-
-    <div class="filter-group">
-        <span class="filter-label" data-i18n="gallery:filters.season">Season</span>
-        <button class="filter-btn active" data-type="season" data-filter="all"
-            data-i18n="gallery:filters.all">All</button>
-        <button class="filter-btn" data-type="season" data-filter="spring"
-            data-i18n="gallery:filters.spring">Spring</button>
-        <button class="filter-btn" data-type="season" data-filter="summer"
-            data-i18n="gallery:filters.summer">Summer</button>
-        <button class="filter-btn" data-type="season" data-filter="autumn"
-            data-i18n="gallery:filters.autumn">Autumn</button>
-        <button class="filter-btn" data-type="season" data-filter="winter"
-            data-i18n="gallery:filters.winter">Winter</button>
-    </div>
-
-</section>
-
-
-    <!-- ── Photo grid (injected by gallery.js) ── -->
-    <main id="gallery-grid"></main>
-
-    <!-- ── Lightbox overlay ── -->
-    <div id="lightbox" class="hidden">
-        <button id="lb-close" aria-label="Close">✕</button>
-        <button id="lb-prev" aria-label="Previous">‹</button>
-        <button id="lb-next" aria-label="Next">›</button>
-        <div id="lb-media-wrap">
-            <img id="lb-img" src="" alt="" />
-            <div id="lb-caption">
-                <p id="lb-title"></p>
-                <p id="lb-description"></p>
-            </div>
-        </div>
-    </div>
-
-    <!-- ── Footer (injected by footer.js) ── -->
-    <div id="footer-placeholder"></div>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.3.0/js/glightbox.min.js"></script>
-
-    <script src="../assets/js/i18n.js"></script>
-    <script src="../assets/js/main.js"></script>
-    <script src="js/gallery.js"></script>
-    <script src="../assets/js/footer.js"></script>
-    <script src="../assets/js/navbar.js"></script>
-
+  <p><a href="../photographs.html">Continue to the current gallery / Zur aktuellen Galerie</a></p>
 </body>
-
 </html>
