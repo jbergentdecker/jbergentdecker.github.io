@@ -1,80 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="i18n-namespaces" content="ui,about" />
-    <meta name="locales-path" content="../assets/locales" />
-    <meta name="components-path" content="../assets/components" />
-
-    <title data-i18n="about.pageTitle">About Me</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Jean-Baptiste Edde</title>
+  <link rel="canonical" href="https://jbedde.com/about.html">
+  <meta http-equiv="refresh" content="0;url=../about.html">
+  <script>
+    const requested = new URLSearchParams(location.search).get('lang');
+    const lang = requested === 'de' || requested === 'en' ? requested : '';
+    location.replace('../about.html' + (lang ? '?lang=' + lang : ''));
+  </script>
 </head>
-
 <body>
-
-    <!-- NAVBAR -->
-    <div id="navbar-placeholder"></div>
-
-    <!-- HERO -->
-    <section class="about-hero">
-        <div class="container">
-            <h1 data-i18n="about.title">About Me</h1>
-        </div>
-    </section>
-
-    <!-- MAIN CONTENT -->
-    <section class="section about-content">
-        <div class="container about-grid">
-
-            <!-- Photo -->
-            <div class="about-photo">
-                <img src="../assets/editorial/images/jean-baptiste-in-the-mountains.webp" alt="Profile photo">
-            </div>
-
-            <!-- Text -->
-            <div class="about-text">
-                <h2 data-i18n="about.whoTitle">Who am I?</h2>
-
-                <p data-i18n="about.bio1">
-                </p>
-                <p data-i18n="about.bio2">
-                </p>
-                <p data-i18n="about.bio3">
-                </p>
-                <p data-i18n="about.bio4">
-                </p>
-                <p data-i18n="about.bio5">
-                </p>
-                <p data-i18n="about.bio6">
-                </p>
-                <p data-i18n="about.bio7">
-                </p>
-                <p data-i18n="about.bio8">
-                </p>
-                <p data-i18n="about.bio9">
-                </p>
-
-                <!-- Contact card -->
-                <div class="contact-card">
-                    <span class="contact-label" data-i18n="about.contactLabel">Get in touch</span>
-                    <a href="mailto:jberentdecker@gmail.com" class="contact-email">
-                        jberentdecker@gmail.com
-                    </a>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <div id="footer-placeholder"></div>
-
-    <script src="../assets/js/i18n.js"></script>
-    <script src="../assets/js/main.js"></script>
-    <script src="../assets/js/footer.js"></script>
-    <script src="../assets/js/navbar.js"></script>
+  <p><a href="../about.html">Continue to the current website / Zur aktuellen Website</a></p>
 </body>
-
 </html>
