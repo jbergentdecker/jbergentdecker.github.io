@@ -37,14 +37,14 @@ html:lang(en) .de-only,html:lang(de) .en-only{display:none}
 .cycle li a:after{content:"↗";margin-left:auto;font:14px var(--sans)}
 .shelf{padding-bottom:clamp(50px,7vw,115px)}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 36px}
-.tiles.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.tiles.three h2{font-size:clamp(29px,2.7vw,45px)}
+
+
 .tiles .story-card{border:0}
 .tiles .story-card h2{text-wrap:balance}
-@media(max-width:850px){.cycle,.tiles.three{grid-template-columns:1fr}.cycle ol{margin-bottom:10px}.cycle img{max-height:58vh;object-fit:contain}.tiles.three{gap:43px}.tiles.three h2{font-size:37px}.tiles{gap:35px 20px}}
+@media(max-width:850px){.cycle{grid-template-columns:1fr}.cycle ol{margin-bottom:10px}.cycle img{max-height:58vh;object-fit:contain}.tiles{gap:35px 20px}}
 @media(max-width:680px){.tiles,.reading .duo{grid-template-columns:1fr}.reading .duo{width:100%;gap:12px}.reading .duo+p{text-align:left}.chapters{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;text-align:left}.chapters a{display:flex;align-items:baseline;line-height:1.45}.reading .page-intro{text-align:left;padding-top:38px}.reading .intro-copy{margin-top:12px}.reading>p{hyphens:auto}.tiles .story-card{margin:0;padding:0}.tiles .story-card .story-info{padding-top:14px}.forward{flex-direction:column;gap:12px}.cycle .intro-copy{font-size:16px}}
 
-@media(min-width:681px){.tiles:not(.three) .story-card:first-child{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:inherit;align-items:center}}
+@media(min-width:681px){.tiles:not(.series-grid) .story-card:first-child{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:inherit;align-items:center}}
 .reading .eyebrow{letter-spacing:.11em}
 .reading .eyebrow a{display:inline-block}
 @media(max-width:400px){.reading .eyebrow{font-size:10px;letter-spacing:.06em}}
@@ -54,3 +54,9 @@ html:lang(en) .de-only,html:lang(de) .en-only{display:none}
 .reading .pairing+p{text-align:left;font-style:normal;line-height:1.62}
 .reading .pairing:has(+p){margin-bottom:clamp(32px,5vw,82px)}
 @media(max-width:1119px){.reading .timed figcaption{padding-right:var(--gutter)}}
+
+.reading .publication{width:var(--measure);margin:clamp(36px,6vw,88px) auto;padding-block:28px;border-block:1px solid var(--rule)}
+.publication p:not(.eyebrow){font:clamp(19px,1.52vw,22px)/1.52 var(--serif);margin:12px 0 16px}
+.publication+.seealso{margin-top:0}
+.reading .page-intro+figure{margin-top:0}
+#series,#essays{scroll-margin-top:32px}

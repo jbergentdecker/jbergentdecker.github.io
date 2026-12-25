@@ -39,13 +39,31 @@
   if(viewer){
     const cards=[...document.querySelectorAll('.image-open')];
     let active=0,previousButton=null;
+    const enquiry=viewer.querySelector('#licence-link');
     const viewerImg=viewer.querySelector('#viewer-image'),cap=viewer.querySelector('#viewer-caption'),count=viewer.querySelector('#image-count');
     function show(i){
       active=(i+cards.length)%cards.length;const source=cards[active].querySelector('img');
       viewerImg.src=source.src;viewerImg.alt=source.alt;
       cap.textContent=cards[active].closest('figure').querySelector('figcaption').textContent;
+      const de=locale==='de';
+      const name=source.getAttribute('src').split('/').pop();
+      const subject=(de?'Bildanfrage':'Photograph enquiry')+' — '+cap.textContent+' ('+name+')';
+      const body=(de?'Ich interessiere mich für dieses Bild':'I’m interested in this photograph')+'\n'+cap.textContent+'\n'+new URL(source.getAttribute('src'),'https://jbedde.com/').href;
+      enquiry.href='mailto:contact@jbedde.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
       count.textContent=(active+1)+' / '+cards.length;
     }
+    let start=null;
+    viewer.addEventListener('touchstart', event=>{
+      start=event.touches.length===1 ? event.touches[0] : null;
+    },{passive:true});
+    viewer.addEventListener('touchcancel',()=>{start=null});
+    viewer.addEventListener('touchend', event=>{
+      if(!start || event.touches.length || (window.visualViewport?.scale || 1)>1) return;
+      const end=event.changedTouches[0];
+      const dx=end.clientX-start.clientX, dy=end.clientY-start.clientY;
+      start=null;
+      if(Math.abs(dx)>50 && Math.abs(dx)>Math.abs(dy)*1.5) show(active+(dx<0?1:-1));
+    },{passive:true});
     cards.forEach((card,i)=>card.addEventListener('click',()=>{
       previousButton=card;show(i);viewer.showModal();document.body.style.overflow='hidden';viewer.querySelector('.viewer-close').focus();
     }));
