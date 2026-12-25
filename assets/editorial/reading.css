@@ -48,3 +48,9 @@ html:lang(en) .de-only,html:lang(de) .en-only{display:none}
 .reading .eyebrow{letter-spacing:.11em}
 .reading .eyebrow a{display:inline-block}
 @media(max-width:400px){.reading .eyebrow{font-size:10px;letter-spacing:.06em}}
+
+/* Camera times in Between the images */
+.reading .timed figcaption{font:500 13px/1.5 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.08em;color:var(--muted);text-align:right;padding:10px 0 0}
+.reading .pairing+p{text-align:left;font-style:normal;line-height:1.62}
+.reading .pairing:has(+p){margin-bottom:clamp(32px,5vw,82px)}
+@media(max-width:1119px){.reading .timed figcaption{padding-right:var(--gutter)}}
